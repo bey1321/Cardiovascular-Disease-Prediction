@@ -1,6 +1,6 @@
 # Cardiovascular Disease Prediction
 
-A machine learning project that predicts the presence of cardiovascular disease using logistic regression, implemented both from scratch and with scikit-learn.
+A machine learning project that predicts the presence of cardiovascular disease using multiple algorithms including Neural Networks, Logistic Regression, and XGBoost.
 
 ## Overview
 
@@ -26,19 +26,27 @@ The dataset is obtained from Kaggle and contains 70,000 patient records with the
 
 ## Implementation
 
-The project includes two implementations:
+The project includes multiple machine learning implementations:
 
-### 1. From Scratch Implementation
-- Logistic regression with gradient descent
-- Custom cost function (binary cross-entropy)
+### 1. Neural Network Implementation
+- Deep learning model using TensorFlow/Keras
+- Dense layers with ReLU activation
+- Dropout regularization to prevent overfitting
+- Adam optimizer for training
+- Binary cross-entropy loss function
+
+### 2. Logistic Regression
+- Custom implementation with gradient descent
+- Scikit-learn implementation with L2 regularization
 - Feature scaling using standardization
-- L2 regularization support
-- Achieved accuracy: ~65-72%
-
-### 2. Scikit-learn Implementation
-- Uses `LogisticRegression` with L2 regularization
-- StandardScaler for feature normalization
+- Custom cost function (binary cross-entropy)
 - Achieved accuracy: ~72%
+
+### 3. XGBoost
+- Gradient boosting implementation
+- Optimized hyperparameters for classification
+- Robust to outliers and non-linear relationships
+- High predictive performance
 
 ## Key Components
 
@@ -56,6 +64,8 @@ pandas
 matplotlib
 seaborn
 scikit-learn
+tensorflow
+xgboost
 ```
 
 ## Usage
@@ -76,16 +86,24 @@ The notebook walks through:
 
 ## Results
 
-| Implementation | Accuracy |
-|----------------|----------|
-| From Scratch (no regularization) | ~65% |
-| From Scratch (with L2 regularization) | ~70-72% |
-| Scikit-learn (L2 regularization) | ~72% |
+| Model | Accuracy |
+|-------|----------|
+| Logistic Regression (From Scratch) | ~65-72% |
+| Logistic Regression (Scikit-learn) | ~72% |
+| Neural Network | [Run notebook to see] |
+| XGBoost | [Run notebook to see] |
+
+## Notebook Structure
+
+- **main.ipynb**: Contains implementations of Logistic Regression and XGBoost
+- **NN_implementation.ipynb**: Dedicated Neural Network implementation using TensorFlow/Keras
 
 ## Learning Objectives
 
-- Understand logistic regression from first principles
-- Implement gradient descent optimization
-- Apply L2 regularization to prevent overfitting
-- Compare custom implementation with production libraries
+- Understand and implement multiple classification algorithms
+- Build neural networks for deep learning classification
+- Implement gradient boosting with XGBoost
+- Compare performance across different model architectures
+- Apply regularization techniques to prevent overfitting
 - Proper train/test data scaling practices
+- Model evaluation and hyperparameter tuning
